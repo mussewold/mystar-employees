@@ -1,0 +1,6 @@
+.mystar-search { width: 26em; }
+.mystar-scroll { max-height: 34em; }
+.mystar-title { max-width: 24em; }
+.mystar-detail { font-size: 0.85em; opacity: 0.7; max-width: 28em; }
+.mystar-button { padding: 4px; border-radius: 6px; }
+.mystar-button:hover, .mystar-button:focus { background-color: rgba(128, 128, 128, 0.35); }

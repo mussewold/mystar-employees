@@ -1,0 +1,7 @@
+{
+  "uuid": "mystar-employees@mussewold.github.io",
+  "name": "MyStar Employees",
+  "description": "Star, rename and reopen your Claude Code sessions from the top bar.\n\nReads Claude Code's local session files. Unofficial, not affiliated with Anthropic.",
+  "shell-version": ["46"],
+  "url": "https://github.com/mussewold/mystar-employees"
+}
